@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aesthetic Moodboard</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: #fff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #222;
+    }
+
+    .grid {
+      column-count: 3;
+      column-gap: 1em;
+      padding: 1em;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: white;
+      margin: 0 0 1em;
+      display: inline-block;
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+      width: 100%;
+      display: block;
+    }
+
+    .card .content {
+      padding: 15px;
+    }
+
+    .card .content h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+    }
+
+    .card .content p {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    @media (max-width: 768px) {
+      .grid {
+        column-count: 2;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .grid {
+        column-count: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌸 Aesthetic Moodboard</h1>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://source.unsplash.com/300x400/?nature,flowers" alt="Nature" />
+      <div class="content">
+        <h2>Peaceful Nature</h2>
+        <p>Serene and calm vibes from the forest.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x500/?aesthetic,books" alt="Books" />
+      <div class="content">
+        <h2>Cozy Reads</h2>
+        <p>Warm coffee and a good book on rainy days.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x450/?vintage,room" alt="Room" />
+      <div class="content">
+        <h2>Vintage Room</h2>
+        <p>Dreamy interior design from the past.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x400/?sky,sunset" alt="Sunset" />
+      <div class="content">
+        <h2>Golden Hour</h2>
+        <p>Capturing the magic of sunset skies.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x460/?flowers,pastel" alt="Flowers" />
+      <div class="content">
+        <h2>Pastel Flowers</h2>
+        <p>Soft colors that bring peace and joy.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://source.unsplash.com/300x400/?coffee,flatlay" alt="Coffee" />
+      <div class="content">
+        <h2>Morning Ritual</h2>
+        <p>Minimal mornings with a hot drink and soft music.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
